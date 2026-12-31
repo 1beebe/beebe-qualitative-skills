@@ -25,7 +25,7 @@ This mirrors standard qualitative practice — open coding before focused coding
 Copy the skill folders into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/<you>/beebe-qualitative-skills
+git clone https://github.com/1beebe/beebe-qualitative-skills
 cp -r beebe-qualitative-skills/skills/* ~/.claude/skills/
 ```
 
@@ -64,7 +64,7 @@ This repository is maintained by Ligaya Beebe, who is completing her father's st
 This repo is one piece of a larger system for turning a physical archive into a coded, citable corpus:
 
 - **[Archive Intelligence](https://github.com/1beebe/document-archivist)** — the intake pipeline. A MindStudio agent that receives scanned documents by email, extracts and cleans OCR text, generates structured metadata, and indexes everything to a Google Sheet. It feeds the corpus that these skills analyze — `qualigpt` and `beebe-policy-framing` pick up where Archive Intelligence's clean text and metadata leave off.
-- **[lakoff-lens](https://github.com/1beebe/lakoff-lens)** — the first attempt. Built in January 2026, one of the first MindStudio agents Ligaya Beebe made: an AI workflow analyzing political text for sentiment and metaphorical framing, deliberately aimed at her father's methodology from the start. It took another five months of building skill to reach Archive Intelligence and, in turn, `beebe-policy-framing` — the version actually capable of running his method on his own archive.
+- **[lakoff-lens](https://github.com/1beebe/lakoff-lens)** — the first attempt. Built in October 2025, one of the first MindStudio agents Ligaya Beebe made: an AI workflow analyzing political text for sentiment and metaphorical framing, deliberately aimed at her father's methodology from the start. Archive Intelligence followed in January 2026, and these skills in July. `beebe-policy-framing` is the version actually capable of running his method on his own archive.
 
 ## License
 
